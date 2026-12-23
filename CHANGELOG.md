@@ -4,6 +4,13 @@ Výpočetní pravidla podle Metodiky Nejvyššího soudu k § 2958 o. z. zůstá
 
 ---
 
+## v1.5 · 24.12.2026
+
+**Vánoční dárek autorek kalkulátoru ZSU všem uživatelům.**
+
+- Nastavena nová funkce pro hodnocení předchorobí (volitelná), tj. možnost hodnotit stav před šetřenou událostí
+---
+
 ## v1.2.2 · 21.09.2026
 
 **Kalkulátor se přizpůsobuje místu, které na stránce skutečně dostal.**
