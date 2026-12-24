@@ -1,5 +1,7 @@
 # Kalkulátor ZSU – Historie verzí
 
+**v1.5.1 · 24.12.2026** – Zlepšeny výstupy do PDF, a to upozornění a čitelnost. Výpočet beze změny.
+
 **v1.5 · 24.12.2026** – Vánoční dárek autorek všem uživatelům. Nová volitelná funkce pro hodnocení předchorobí. Vznikla o Velikonocích 2026 (první interní verze 03.04.2026).
 
 **v1.2.2 · 21.09.2026** – Opraveno zobrazení na užší stránce a načtení uloženého případu.
