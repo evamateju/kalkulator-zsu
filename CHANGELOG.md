@@ -9,6 +9,8 @@ Výpočetní pravidla podle Metodiky Nejvyššího soudu k § 2958 o. z. zůstá
 **Vánoční dárek autorek kalkulátoru ZSU všem uživatelům.**
 
 - Nastavena nová funkce pro hodnocení předchorobí (volitelná), tj. možnost hodnotit stav před šetřenou událostí
+- Funkce vznikla o Velikonocích 2026 (první interní verze 03.04.2026) a do zveřejnění se dále vyvíjela a testovala.
+
 ---
 
 ## v1.2.2 · 21.09.2026
